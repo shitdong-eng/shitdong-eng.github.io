@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>吕乐东 | 个人主页</title>
+  <meta name="description" content="吕乐东的个人主页：武汉东湖学院计算机科学与技术专业，Java 与 Linux 学习者。">
+  <meta name="theme-color" content="#2563eb">
+  <meta property="og:title" content="吕乐东 | 个人主页">
+  <meta property="og:description" content="武汉东湖学院 · 计算机科学与技术 · Java / Linux">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="#home">
+      <span class="brand-mark">吕</span>
+      <span class="brand-text">吕乐东</span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#about">关于我</a>
+      <a href="#skills">技能</a>
+      <a href="#projects">项目</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换深浅色主题">🌙</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- 首页 -->
+  <section id="home" class="hero container">
+    <div class="hero-text">
+      <p class="eyebrow">HELLO, WORLD</p>
+      <h1>我是 <span class="accent">吕乐东</span></h1>
+      <p class="subtitle">武汉东湖学院 · 计算机科学与技术 · 2024 级</p>
+      <p class="lead">把课堂上的每一个实验，做成能跑起来、也能讲清楚的东西。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">看看我的项目</a>
+        <a class="btn btn-ghost" href="#contact">联系我</a>
+      </div>
+    </div>
+
+    <aside class="hero-card" aria-label="个人信息">
+      <img class="avatar" src="assets/avatar.svg" alt="吕乐东的头像" width="168" height="168">
+      <ul class="facts">
+        <li><span>所在</span><b>武汉 · 东湖</b></li>
+        <li><span>方向</span><b>Java / Linux</b></li>
+        <li><span>GitHub</span><b>shitdong-eng</b></li>
+      </ul>
+    </aside>
+  </section>
+
+  <!-- 关于我 -->
+  <section id="about" class="section container reveal">
+    <h2 class="section-title">关于我</h2>
+    <div class="about-grid">
+      <p class="about-text">
+        我是吕乐东，武汉东湖学院计算机科学与技术专业 2024 级学生。喜欢把课本上的概念落到代码里：
+        用面向对象的思想写过生产线模拟和成绩管理，也用它做过一个只读的课时查询系统。
+        最近在系统学习 Linux：从用户与权限、软件源，到 Apache 的部署与防火墙策略。
+        我相信“能跑通、能解释、能复现”才是一次实验真正的完成。
+      </p>
+      <ul class="timeline">
+        <li>
+          <b>2024.09 — 至今</b>
+          <span>武汉东湖学院 · 计算机科学与技术 · 本科</span>
+        </li>
+        <li>
+          <b>2025 — 2026</b>
+          <span>主修：Java 程序设计、数据结构、数据库原理、Linux 操作系统实践</span>
+        </li>
+        <li>
+          <b>2026.12</b>
+          <span>在 Ubuntu 上完成个人 Web 站点部署（Apache + ufw）</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 技能 -->
+  <section id="skills" class="section container reveal">
+    <h2 class="section-title">技能</h2>
+    <div class="skill-grid">
+      <article class="skill-card">
+        <h3>Java</h3>
+        <p>面向对象、集合框架、异常处理；写过抽象类 + 多态 + 工厂的小工程。</p>
+        <div class="bar"><i style="width:78%"></i></div>
+      </article>
+      <article class="skill-card">
+        <h3>Linux</h3>
+        <p>Ubuntu 基础操作、用户与权限、软件源配置、Apache 部署、ufw 防火墙。</p>
+        <div class="bar"><i style="width:70%"></i></div>
+      </article>
+      <article class="skill-card">
+        <h3>C 语言</h3>
+        <p>数组、指针、结构体与文件操作，课程实验均已独立完成。</p>
+        <div class="bar"><i style="width:62%"></i></div>
+      </article>
+      <article class="skill-card">
+        <h3>Python</h3>
+        <p>基础语法与常用库，能写小脚本处理数据和文件。</p>
+        <div class="bar"><i style="width:55%"></i></div>
+      </article>
+      <article class="skill-card">
+        <h3>HTML / CSS</h3>
+        <p>语义化标签、响应式布局、CSS 变量与深浅色主题（本页就是手写的）。</p>
+        <div class="bar"><i style="width:68%"></i></div>
+      </article>
+      <article class="skill-card">
+        <h3>MySQL</h3>
+        <p>建库建表、基本增删改查与简单索引。</p>
+        <div class="bar"><i style="width:58%"></i></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 项目 -->
+  <section id="projects" class="section container reveal">
+    <h2 class="section-title">项目</h2>
+    <div class="project-grid">
+      <article class="project-card">
+        <header>
+          <span class="tag">Java</span>
+          <span class="tag tag-soft">面向对象</span>
+        </header>
+        <h3>羽毛球拍生产线模拟</h3>
+        <p>抽象类 + 三个子类 + 工厂 + 集合：三条产线五轮增产，用多态统一处理，自定义异常拦截非法产量。</p>
+        <p class="meta">抽象类 · 继承 · 多态 · 简单工厂</p>
+      </article>
+
+      <article class="project-card">
+        <header>
+          <span class="tag">Java</span>
+          <span class="tag tag-soft">集合</span>
+        </header>
+        <h3>学生成绩管理系统</h3>
+        <p>ArrayList 增删改查 + 成绩统计；把输入改为“读字符串再解析”，输错不崩、能重输。</p>
+        <p class="meta">ArrayList · 封装 · 输入健壮性</p>
+      </article>
+
+      <article class="project-card">
+        <header>
+          <span class="tag">Java</span>
+          <span class="tag tag-soft">数组</span>
+        </header>
+        <h3>课时查询系统</h3>
+        <p>对象数组保存一学期 16 周课时，支持按周次、阈值、区间查询与统计，只读设计。</p>
+        <p class="meta">对象数组 · 顺序查找 · 极值统计</p>
+      </article>
+
+      <article class="project-card">
+        <header>
+          <span class="tag">Linux</span>
+          <span class="tag tag-soft">Web</span>
+        </header>
+        <h3>个人主页（本站）</h3>
+        <p>HTML/CSS/JS 手写，无第三方依赖；在 Ubuntu 上用 Apache 发布，ufw 放行 80/443 与 SSH。</p>
+        <p class="meta">Apache · ufw · 响应式</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" class="section container reveal">
+    <h2 class="section-title">联系我</h2>
+    <div class="contact-card">
+      <p>如果你想聊课程实验、Java 或者 Linux，欢迎通过下面的方式找我。</p>
+      <ul class="contact-list">
+        <li><span class="ico">⌘</span><a href="https://github.com/shitdong-eng" target="_blank" rel="noopener">github.com/shitdong-eng</a></li>
+        <li><span class="ico">⌂</span><span>武汉东湖学院 · 计算机科学学院</span></li>
+        <li><span class="ico">@</span><span>武汉 · 东湖</span></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© <span id="year">2026</span> 吕乐东 · 武汉东湖学院 计算机科学与技术</span>
+    <span class="footer-note">本页面由 HTML / CSS / JavaScript 手写，部署于 Ubuntu + Apache</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
